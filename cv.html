@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV · Swayon Bhunia</title>
+  <meta name="description" content="Download Swayon Bhunia's resume.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="cv">
+
+<main class="container">
+  <header class="page-hero reveal">
+    <p class="eyebrow">Curriculum Vitae</p>
+    <h1>Download my CV.</h1>
+    <p class="lead">Two versions, each tailored to a role type. Pick the one that fits.</p>
+  </header>
+
+  <section class="reveal" style="padding-top:0">
+    <div class="grid grid-2">
+      <div class="card">
+        <span class="badge">AI / ML & Data</span>
+        <h3>AI & Healthcare Analytics Resume</h3>
+        <p>For machine learning, data science, AI engineering and healthcare analytics roles.</p>
+        <div class="btn-row">
+          <a class="btn" href="assets/cv/Swayon_Bhunia_Resume_AI.pdf" download>⬇ Download PDF</a>
+          <a class="btn ghost" href="#preview" onclick="document.getElementById('cv-frame').src='assets/cv/Swayon_Bhunia_Resume_AI.pdf'">Preview</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge">Software</span>
+        <h3>Software Engineering Resume</h3>
+        <p>For software engineering, backend and full-stack development roles.</p>
+        <div class="btn-row">
+          <a class="btn" href="assets/cv/Swayon_Bhunia_Resume_Software.pdf" download>⬇ Download PDF</a>
+          <a class="btn ghost" href="#preview" onclick="document.getElementById('cv-frame').src='assets/cv/Swayon_Bhunia_Resume_Software.pdf'">Preview</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal" id="preview">
+    <iframe id="cv-frame" class="cv-frame" src="assets/cv/Swayon_Bhunia_Resume_AI.pdf" title="Resume preview"></iframe>
+    <p class="meta" style="margin-top:.75rem">Preview not showing on your phone? Use the download buttons above.</p>
+  </section>
+</main>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

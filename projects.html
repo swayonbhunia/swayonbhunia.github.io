@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects · Swayon Bhunia</title>
+  <meta name="description" content="Projects by Swayon Bhunia: agentic AI, machine learning, IoT and systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="projects">
+
+<main class="container">
+  <header class="page-hero reveal">
+    <p class="eyebrow">Projects</p>
+    <h1>Things I've designed, built and evaluated.</h1>
+    <p class="lead">From agentic AI for hospital analytics to IoT hardware: research and engineering projects from Binghamton University and VIT.</p>
+  </header>
+
+  <!-- ===== Featured: M.S. project ===== -->
+  <section class="reveal" style="padding-top:0">
+    <article class="featured">
+      <div>
+        <span class="badge">Featured · M.S. Project · Dec 2026</span>
+        <h2>Design and Evaluation of an Agentic AI System for Hospital Performance Analytics</h2>
+        <p class="meta" style="font-size:1rem">A RAG-enhanced Text-to-SQL assistant with a CMS data warehouse and business intelligence dashboard</p>
+        <p style="color:var(--muted)">
+          An AI assistant that lets people ask questions about hospital performance in plain English. It retrieves
+          the right schema and domain context, writes and runs SQL against a warehouse of public CMS
+          (Centers for Medicare & Medicaid Services) hospital data, and presents the results alongside a BI dashboard.
+        </p>
+        <!-- EDIT: add your real results here, e.g. SQL accuracy, latency, number of tables or questions evaluated -->
+        <ul>
+          <li>Agentic workflow that plans, generates, checks and refines SQL queries</li>
+          <li>Retrieval-augmented generation over schema and metric definitions</li>
+          <li>CMS data warehouse modelled for hospital quality and performance metrics</li>
+          <li>Business intelligence dashboard for visual exploration</li>
+          <li>Systematic evaluation of the assistant's answers</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Agentic AI</span><span class="tag">LLMs</span><span class="tag">RAG</span>
+          <span class="tag">Text-to-SQL</span><span class="tag">Data Warehouse</span><span class="tag">CMS Data</span>
+          <span class="tag">BI Dashboard</span><span class="tag">Healthcare Analytics</span>
+        </div>
+        <div class="btn-row">
+          <!-- EDIT: replace with the repo / report / demo links -->
+          <a class="btn" href="https://github.com/swayonbhunia" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn ghost" href="#">Read the report</a>
+        </div>
+      </div>
+      <div class="pipeline" aria-label="System pipeline">
+        <div class="pipe-step"><span>1</span> User asks a question in plain English</div>
+        <div class="pipe-step"><span>2</span> Agent retrieves schema & metric context (RAG)</div>
+        <div class="pipe-step"><span>3</span> LLM generates SQL, then validates and repairs it</div>
+        <div class="pipe-step"><span>4</span> Query runs on the CMS hospital data warehouse</div>
+        <div class="pipe-step"><span>5</span> Answer, table & BI dashboard view</div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== Other projects ===== -->
+  <section class="reveal" style="padding-top:0">
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="meta">Machine Learning · Binghamton University · Aug – Dec 2024</div>
+        <h3>Proactive Habit Drop Detection System</h3>
+        <p>Binary classifier predicting when users are about to drop a healthy habit, built on 9,640 records from 33 real Fitbit users. It reached <b>AUC-ROC 0.9306</b> on unseen users using XGBoost, SMOTE, probability calibration and 11 engineered time-series features. Includes SHAP explainability, a rolling-window algorithm for automatic target labelling, and a live Streamlit dashboard with a hybrid ML + rule-based intervention engine.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">SHAP</span><span class="tag">Streamlit</span><span class="tag">Health data</span></div>
+        <div class="links"><a href="https://github.com/swayonbhunia/habit-drop-predictor" target="_blank" rel="noopener">GitHub →</a></div>
+      </article>
+
+      <article class="card">
+        <div class="meta">IoT Research · Binghamton University · Aug – Dec 2024</div>
+        <h3>Evaluation of Mobile LoRa</h3>
+        <p>Designed and ran real-world experiments on LoRa communication in moving environments. I analysed packet reception rate against distance and elevation to find what makes IoT networks more reliable.</p>
+        <div class="tags"><span class="tag">LoRa</span><span class="tag">IoT</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span></div>
+        <!-- EDIT: add a repo link if you have one -->
+      </article>
+
+      <article class="card">
+        <div class="meta">Systems · VIT University · Aug – Dec 2023</div>
+        <h3>All-India Unified Transit System using NFC</h3>
+        <p>A secure payment architecture for a nationwide NFC transit card. I implemented data-flow logic and REST API principles for fraud prevention and secure data exchange, and reduced transaction latency.</p>
+        <div class="tags"><span class="tag">NFC</span><span class="tag">REST APIs</span><span class="tag">Security</span><span class="tag">System Design</span></div>
+      </article>
+
+      <article class="card">
+        <div class="meta">IoT Hardware · VIT University · Apr – Jun 2022</div>
+        <h3>Smart Car Parking using Arduino</h3>
+        <p>Arduino-based parking system with IoT sensors and ThingSpeak cloud monitoring that shows free spaces in real time, cutting search time and fuel use. <b>2nd Runner-Up, VIT Hackathon 2022 (IoT)</b>.</p>
+        <div class="tags"><span class="tag">Arduino</span><span class="tag">ThingSpeak</span><span class="tag">Sensors</span><span class="tag">🏆 Hackathon</span></div>
+      </article>
+
+      <article class="card">
+        <div class="meta">Research · VIT University · 2023</div>
+        <h3>Hybrid ML for Forecasting Disease Outbreaks</h3>
+        <p>Correlation-based feature selection combined with a hybrid machine-learning model for disease-outbreak forecasting. Published and presented at IEEE ICESC 2023.</p>
+        <div class="tags"><span class="tag">Machine Learning</span><span class="tag">Feature Selection</span><span class="tag">Public Health</span></div>
+        <div class="links"><a href="publications.html">Publication →</a></div>
+      </article>
+
+      <article class="card">
+        <div class="meta">Internship · Tuli e Services · Nov – Dec 2022</div>
+        <h3>Order Management System Modules</h3>
+        <p>Python modules for a trading Order Management System using NumPy and SQLite, with work on trade-execution workflows and REST APIs.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">NumPy</span><span class="tag">REST</span></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
